@@ -1,0 +1,32 @@
+h1{color: blue;
+}
+table{
+    background: rgb(241, 157, 78);
+}
+tr,td{border: 2px solid;
+    border-color: blueviolet;
+
+}
+.horac{background-color: chocolate;}
+.fila1{background-color: cornflowerblue;}
+
+img{ height: 350px;
+    width: 200px;
+
+}
+body {
+    background-color: #f0f8ff;
+    color: #333;
+}
+h1, h2, h3 {
+    color: #0066cc;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+table, th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: left;
+}
